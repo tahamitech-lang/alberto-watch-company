@@ -2,35 +2,42 @@ const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
 
-// images Folder ka rasta
 const inputDir = path.join(__dirname, 'images');
 
 async function run() {
-  // images Folder me jo jo Files hain, un ki List banao
   const files = fs.readdirSync(inputDir);
 
   for (const file of files) {
     const lower = file.toLowerCase();
 
-    // Sirf in wali Images ko pakro - .jpg, .jpeg, .png, .jfif
+    // CHANGE: -temp wali adhoori Files ko chhoro, un ko mat pakro
+    if (lower.includes('-temp')) continue;
+
     if (
       lower.endsWith('.jpg') ||
       lower.endsWith('.jpeg') ||
       lower.endsWith('.png') ||
-      lower.endsWith('.jfif')
+      lower.endsWith('.jfif') ||
+      lower.endsWith('.webp')
     ) {
       const inputPath = path.join(inputDir, file);
       const name = path.parse(file).name;
       const outputPath = path.join(inputDir, name + '.webp');
+      const tempPath = path.join(inputDir, name + '-temp.webp');
 
-      // WebP banao, Quality 75 rakhi hai - Size chhota, Quality achi
-      await sharp(inputPath).webp({ quality: 75 }).toFile(outputPath);
+      // File ko pehle Memory me parho, taake wo Lock na ho
+      const buffer = fs.readFileSync(inputPath);
+      await sharp(buffer).resize(800).webp({ quality: 70 }).toFile(tempPath);
 
-      console.log('Ho gaya: ' + file + ' -> ' + name + '.webp');
+      // CHANGE: Delete nahi, Copy karo - EBUSY nahi aayega
+      fs.copyFileSync(tempPath, outputPath);
+      fs.unlinkSync(tempPath);
+
+      console.log('Ho gaya: ' + file + ' -> ' + name + '.webp - Halki ho gayi');
     }
   }
 
-  console.log('Sab khatam - Saari images WebP ban gayi!');
+  console.log('Sab khatam - Saari images Chhoti aur Halki WebP ban gayi!');
 }
 
 run();
