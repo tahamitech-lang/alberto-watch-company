@@ -255,20 +255,17 @@ table.pl th{background:var(--navy);color:var(--gold);cursor:pointer;white-space:
 <script>
 document.addEventListener("DOMContentLoaded", async function() {
     const counterSpan = document.getElementById('visitorCount');
-    const START_COUNT = 1430; 
-    
-    // Format: 001,430
+    const START_COUNT = 1430;
+
     const formatNumber = (num) => {
         return "Visitors: " + String(num).padStart(6, '0').replace(/(\d{3})(\d{3})/, '$1,$2');
     };
 
-    // 1. Pehle fallback dikhao taake kuch blank na ho
     counterSpan.textContent = formatNumber(START_COUNT);
 
     try {
-        // 2. API Call
-        const TOKEN = 'ut_9dkBEhYuS6SNByeHzmIpD3CGQX10pdZuFfTiTDMo'; // <--- YAHAN APNA TOKEN DAALEIN
-        const WORKSPACE = 'tahamitech-lang-s-team'; 
+        const TOKEN = 'ut_2mD68p6cJbA541X8jTlIfvIhE6CvqGXQSkKMrub6'; // <-- Yahan NAYA Wala Token dalna hai, purana wala nahi
+        const WORKSPACE = 'tahamitech-lang-s-team';
         const COUNTER = 'alberto-visits';
 
         const response = await fetch(`https://api.counterapi.dev/v1/${WORKSPACE}/${COUNTER}/up`, {
@@ -281,10 +278,11 @@ document.addEventListener("DOMContentLoaded", async function() {
 
         const data = await response.json();
 
-        // 3. Check karo ke API success hui ya nahi
-        if (response.ok && data && data.count !== undefined) {
-            // Final count = Start (1430) + API Count
-            const finalCount = START_COUNT + data.count;
+        // FIX: Bara C wala Count bhi check karo, Chhota c wala bhi
+        const apiCount = data.Count ?? data.count ?? 0;
+
+        if (response.ok) {
+            const finalCount = START_COUNT + apiCount;
             counterSpan.textContent = formatNumber(finalCount);
         } else {
             throw new Error("API Response Error");
@@ -297,7 +295,7 @@ document.addEventListener("DOMContentLoaded", async function() {
 });
 </script>
 
-<!-- ✅ MAIN APP SCRIPT -->
+<!-- MAIN APP SCRIPT -->
 <script>
 // FALLBACK data (Images updated to .webp as requested)
 const FALLBACK = [{"id":1,"brand":"Rolex","model":"Submariner Date","category":"Luxury","movement":"Automatic (Cal. 3235)","water":"300 m","warranty":"5 years","price":14500,"availability":"Made to order","image":"images/rolex-41mm.webp","description":"The benchmark diver, in Oystersteel with a unidirectional ceramic bezel."},{"id":2,"brand":"Rolex","model":"Datejust 36","category":"Luxury","movement":"Automatic (Cal. 3235)","water":"100 m","warranty":"5 years","price":11200,"availability":"In stock","image":"images/rolex-just36.webp","description":"A fluted bezel and Jubilee bracelet define the everyday classic."},{"id":3,"brand":"Rolex","model":"GMT-Master II","category":"Luxury","movement":"Automatic (Cal. 3285)","water":"100 m","warranty":"5 years","price":13800,"availability":"Waitlist","image":"images/rolex-gmt.webp","description":"Dual time zones with a two-colour Cerachrom bezel for frequent travellers."},{"id":4,"brand":"Citizen","model":"Eco-Drive Promaster Diver","category":"Luxury","movement":"Eco-Drive Solar Quartz","water":"200 m","warranty":"5 years","price":395,"availability":"In stock","image":"images/eco-drive.webp","description":"Light-powered diver that never needs a battery change."},{"id":5,"brand":"Citizen","model":"Eco-Drive Corso","category":"Luxury","movement":"Eco-Drive Solar Quartz","water":"50 m","warranty":"5 years","price":249,"availability":"In stock","image":"images/eco-drive-corso.webp","description":"A slim dress watch powered by any light source."},{"id":6,"brand":"Michael Kors","model":"Bradshaw Chronograph","category":"Luxury","movement":"Quartz Chronograph","water":"50 m","warranty":"2 years","price":275,"availability":"In stock","image":"images/bradshow.webp","description":"Bold gold-tone case with a three-eye chronograph dial."},{"id":7,"brand":"Bulova","model":"Lunar Pilot Chronograph","category":"Vintage","movement":"Precisionist Quartz","water":"30 m","warranty":"3 years","price":595,"availability":"In stock","image":"images/lunarpilot.webp","description":"A re-issue of the watch worn on the Moon in 1971."},{"id":8,"brand":"Bulova","model":"Accutron Spaceview 1960","category":"Vintage","movement":"Tuning-fork Electrostatic","water":"30 m","warranty":"3 years","price":1450,"availability":"Limited","image":"images/accutrone.webp","description":"Exposed dial and tuning-fork movement from the 1960s."},{"id":9,"brand":"Omega","model":"Seamaster 1960s (Pre-owned)","category":"Vintage","movement":"Manual wind (Cal. 552)","water":"Not rated","warranty":"1 year (store)","price":2100,"availability":"1 piece","image":"images/seamester.webp","description":"Serviced and appraised in our workshop, with a patinated dial."},{"id":10,"brand":"Seiko","model":"6139 Chronograph (Pre-owned)","category":"Vintage","movement":"Automatic Chronograph","water":"Not rated","warranty":"1 year (store)","price":1250,"availability":"1 piece","image":"images/sieko 1.webp","description":"The first automatic chronograph in space, fully restored."},{"id":11,"brand":"Michael Kors","model":"Gen 6 Bradshaw Smartwatch","category":"Smart Watches","movement":"Wear OS Smart","water":"30 m","warranty":"2 years","price":299,"availability":"In stock","image":"images/michael-cores.webp","description":"Wear OS with heart-rate, GPS and NFC payments."},{"id":12,"brand":"Citizen","model":"CZ Smart","category":"Smart Watches","movement":"Wear OS Smart","water":"50 m","warranty":"2 years","price":350,"availability":"In stock","image":"images/citizen-cz.webp","description":"IBM Watson-powered coaching with SpO2 and sleep tracking."}];
