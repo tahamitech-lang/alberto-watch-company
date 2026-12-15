@@ -2,386 +2,636 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alberto Watch Company | Watch Repair, Appraisal & Retail</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0B132B;--gold:#D4AF37;--ivory:#FFF;--mist:#F8F9FA;--ink:#1c2233}
+:root{--navy:#0B132B; --gold:#D4AF37; --mist:#F8F9FA; --ink:#1c2233}
 html{scroll-behavior:smooth}
-body{font-family:'Poppins',sans-serif;color:var(--ink);background:var(--mist);padding-bottom:44px}
+body{font-family:'Poppins',sans-serif; color:var(--ink); background:var(--mist); padding-bottom:44px}
 h1,h2,h3,h4,.brand{font-family:'Playfair Display',serif}
-.topbar{background:var(--navy);color:#fff;padding:.7rem 0}
-.brand{color:var(--gold);font-size:1.5rem;letter-spacing:.04em;text-decoration:none;display:flex;gap:.6rem;align-items:center}
-.visitors{border:1px solid var(--gold);color:var(--gold);padding:.25rem .8rem;border-radius:2rem;font-size:.85rem}
-.navbar{background:#0f1a3a;position:sticky;top:0;z-index:1000}
-.navbar .nav-link{color:#cfd3e0;padding:.8rem .9rem;transition:color .3s,border-color .3s;border-bottom:2px solid transparent;cursor:pointer}
+.topbar{background:var(--navy); color:#fff; padding:.7rem 0}
+.brand{color:var(--gold); font-size:1.5rem; text-decoration:none; display:flex; gap:.6rem; align-items:center}
+.visitors{border:1px solid var(--gold); color:var(--gold); padding:.25rem .8rem; border-radius:2rem; font-size:.85rem}
+.navbar{background:#0f1a3a; position:sticky; top:0; z-index:1000}
+.navbar .nav-link{color:#cfd3e0; padding:.8rem .9rem; border-bottom:2px solid transparent; cursor:pointer}
 .navbar .nav-link:hover{color:var(--gold)}
-.navbar .nav-link.active{color:var(--gold);border-bottom-color:var(--gold)}
-.navbar-toggler{border-color:var(--gold)}
-.navbar-toggler-icon{filter:invert(1)}
-.page{display:none;padding:3.5rem 0;min-height:70vh}
+.navbar .nav-link.active{color:var(--gold); border-bottom-color:var(--gold)}
+.page{display:none; padding:3.5rem 0; min-height:70vh}
 .page.on{display:block}
-.hero{background:linear-gradient(rgba(11,19,43,.82),rgba(11,19,43,.88)),url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1600&q=70') center/cover;color:#fff;padding:7rem 0;text-align:center}
+.hero{background:linear-gradient(rgba(11,19,43,.82),rgba(11,19,43,.88)),url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1600&q=70') center/cover; color:#fff; padding:7rem 0; text-align:center}
 .hero h1{font-size:clamp(2.2rem,6vw,4rem)}
-.hero p{max-width:40rem;margin:1rem auto 2rem;color:#d9dcea}
-.btn-gold{background:var(--gold);color:var(--navy);border:0;font-weight:600}
-.btn-gold:hover{background:#e6c24d;color:var(--navy)}
-.btn-outline-gold{border:1px solid var(--gold);color:var(--gold)}
-.btn-outline-gold:hover,.btn-outline-gold.active{background:var(--gold);color:var(--navy)}
-h2.title{color:var(--navy);margin-bottom:.4rem}
-.rule{width:70px;height:3px;background:var(--gold);margin:0 0 2rem}
-
-.wcard{background:#fff;border:1px solid #e8e8ee;cursor:pointer;height:100%;transition:border-color .3s, transform .3s; display: flex; flex-direction: column;}
-.wcard:hover{border-color:var(--gold); transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.05);}
-.wcard img{width:100%; height:260px; object-fit:cover; object-position: center; border-bottom: 1px solid #eee;}
-.wcard .brandname{color:#8a7424;font-size:.8rem; text-transform:uppercase; letter-spacing: 1px;}
-.price{color:var(--navy);font-weight:600}
-
-.tech{background:var(--navy);color:#fff;padding:1.5rem;height:100%;border-left:3px solid var(--gold)}
-.tech p{color:#c4c8d8;margin:0}
-
-.gal img{width:100%; height:220px; object-fit:cover; object-position: center; cursor:zoom-in; border-radius: 4px; transition: opacity 0.3s;}
-.gal img:hover { opacity: 0.85; }
-
-table.pl th{background:var(--navy);color:var(--gold);cursor:pointer;white-space:nowrap}
-.sitemap{background:var(--navy);color:#cfd3e0;padding:2.5rem 0}
-.sitemap a{display:block;color:#cfd3e0;text-decoration:none;padding:.15rem 0;cursor:pointer}
+.hero p{max-width:40rem; margin:1rem auto 2rem; color:#d9dcea}
+.btn-gold{background:var(--gold); color:var(--navy); border:0; font-weight:600}
+.btn-gold:hover{background:#e6c24d; color:var(--navy)}
+.btn-outline-gold{border:1px solid var(--gold); color:var(--gold)}
+.btn-outline-gold:hover,.btn-outline-gold.active{background:var(--gold); color:var(--navy)}
+h2.title{color:var(--navy); margin-bottom:.4rem}
+.rule{width:70px; height:3px; background:var(--gold); margin:0 0 2rem}
+.wcard{background:#fff; border:1px solid #e8e8ee; cursor:pointer; height:100%; display:flex; flex-direction:column}
+.wcard:hover{border-color:var(--gold); transform:translateY(-2px); box-shadow:0 4px 12px rgba(0,0,0,.05)}
+.wcard img{width:100%; height:260px; object-fit:cover; border-bottom:1px solid #eee}
+.wcard .brandname{color:#8a7424; font-size:.8rem; text-transform:uppercase; letter-spacing:1px}
+.price{color:var(--navy); font-weight:600}
+.tech{background:var(--navy); color:#fff; padding:1.5rem; height:100%; border-left:3px solid var(--gold)}
+.tech p{color:#c4c8d8; margin:0}
+.gal img{width:100%; height:220px; object-fit:cover; cursor:zoom-in; border-radius:4px}
+.gal img:hover{opacity:.85}
+table.pl th{background:var(--navy); color:var(--gold); cursor:pointer; white-space:nowrap}
+.sitemap{background:var(--navy); color:#cfd3e0; padding:2.5rem 0}
+.sitemap a{display:block; color:#cfd3e0; text-decoration:none; padding:.15rem 0; cursor:pointer}
 .sitemap a:hover{color:var(--gold)}
 .sitemap h5{color:var(--gold)}
-.ticker{position:fixed;bottom:0;width:100%;z-index:9999;background:var(--navy);color:#fff;border-top:2px solid var(--gold);overflow:hidden;height:40px;line-height:40px;white-space:nowrap}
-.ticker-track{display:inline-block;padding-left:100%;animation:scroll 35s linear infinite}
+.ticker{position:fixed; bottom:0; width:100%; z-index:9999; background:var(--navy); color:#fff; border-top:2px solid var(--gold); overflow:hidden; height:40px; line-height:40px; white-space:nowrap}
+.ticker-track{display:inline-block; padding-left:100%; animation:scroll 35s linear infinite}
 .ticker:hover .ticker-track{animation-play-state:paused}
 .ticker span{margin-right:4rem}
 .ticker b{color:var(--gold)}
 @keyframes scroll{to{transform:translateX(-100%)}}
-
-.modal-dialog { max-width: 800px; } 
-#wm .modal-body img { width: 100%; max-height: 450px; object-fit: contain; background: #f8f9fa; border-radius: 8px; padding: 10px; }
-#lb .modal-dialog { max-width: 850px; }
-#lb .modal-content { background: #000 !important; border: none; border-radius: 8px; }
-#lbI { width: 100%; max-height: 75vh; object-fit: contain; display: block; margin: 0 auto; }
-
-@media(prefers-reduced-motion:reduce){ .ticker-track{animation-duration:120s} html{scroll-behavior:auto} }
-@media print{ .topbar,.navbar,.ticker,.sitemap,.no-print{display:none!important} .page{display:none!important} #pricelist{display:block!important} }
-
-#smBig a { color: var(--navy); text-decoration: none; font-size: 1.1rem; transition: color 0.3s; }
-#smBig a:hover { color: var(--gold); }
-
-.qr-card {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    background: #152243;
-    padding: 8px 16px 8px 8px;
-    border-radius: 8px;
-    border: 1px solid rgba(212, 175, 55, 0.4);
-    transition: all 0.3s ease;
-    position: relative;
-    cursor: pointer;
-    text-decoration: none !important;
-}
-.qr-card:hover {
-    background: #1a2a52;
-    border-color: var(--gold);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-    transform: translateY(-2px);
-}
-.qr-card img {
-    width: 45px;
-    height: 45px;
-    border-radius: 4px;
-    background: #fff;
-    padding: 3px;
-}
-.qr-text-wrap {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-}
-.qr-text-top {
-    font-size: 0.65rem;
-    color: #aeb5c7;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    margin-bottom: 2px;
-}
-.qr-text-bottom {
-    font-size: 1rem;
-    color: var(--gold);
-    font-weight: 600;
-    font-family: 'Poppins', sans-serif;
-    line-height: 1;
-}
-.qr-tooltip {
-    position: absolute;
-    bottom: 115%;
-    left: 50%;
-    transform: translateX(-50%) translateY(5px);
-    background: #0B132B;
-    color: #fff;
-    padding: 6px 12px;
-    border-radius: 4px;
-    font-size: 0.75rem;
-    white-space: nowrap;
-    opacity: 0;
-    visibility: hidden;
-    transition: all 0.3s ease;
-    border: 1px solid var(--gold);
-    pointer-events: none;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
-}
-.qr-tooltip::after {
-    content: '';
-    position: absolute;
-    top: 100%;
-    left: 50%;
-    transform: translateX(-50%);
-    border-width: 4px;
-    border-style: solid;
-    border-color: var(--gold) transparent transparent transparent;
-}
-.qr-card:hover .qr-tooltip {
-    opacity: 1;
-    visibility: visible;
-    transform: translateX(-50%) translateY(0);
-}
-
-.footer-title { margin-bottom: 1.2rem; font-weight: 600; }
-.footer-links a { display: block; color: #cfd3e0; text-decoration: none; padding: 0.4rem 0; transition: color 0.3s; font-size: 0.95rem; }
-.footer-links a:hover { color: var(--gold); padding-left: 5px; }
-.footer-contact-info { color: #cfd3e0; font-size: 0.95rem; line-height: 1.8; margin-bottom: 1.5rem; }
-@media (max-width: 768px) {
-    .footer-col { text-align: center; margin-bottom: 2rem; }
-    .qr-card { justify-content: center; margin: 0 auto; }
-    .qr-text-wrap { text-align: left; }
-}
+.modal-dialog{max-width:800px}
+#wm .modal-body img{width:100%; max-height:450px; object-fit:contain; background:#f8f9fa; border-radius:8px; padding:10px}
+#lb .modal-dialog{max-width:850px}
+#lb .modal-content{background:#000 !important; border:none}
+#lbI{width:100%; max-height:75vh; object-fit:contain; display:block; margin:0 auto}
+.footer-title{margin-bottom:1.2rem; font-weight:600}
+.footer-links a{display:block; color:#cfd3e0; text-decoration:none; padding:.4rem 0; font-size:.95rem}
+.footer-links a:hover{color:var(--gold); padding-left:5px}
+.footer-contact-info{color:#cfd3e0; font-size:.95rem; line-height:1.8; margin-bottom:1.5rem}
+.qr-card{display:inline-flex; align-items:center; gap:12px; background:#152243; padding:8px 16px 8px 8px; border-radius:8px; border:1px solid rgba(212,175,55,.4); position:relative; cursor:pointer; text-decoration:none !important}
+.qr-card:hover{background:#1a2a52; border-color:var(--gold); transform:translateY(-2px)}
+.qr-card img{width:45px; height:45px; border-radius:4px; background:#fff; padding:3px}
+.qr-text-wrap{display:flex; flex-direction:column; text-align:left}
+.qr-text-top{font-size:.65rem; color:#aeb5c7; text-transform:uppercase; letter-spacing:1.5px; margin-bottom:2px}
+.qr-text-bottom{font-size:1rem; color:var(--gold); font-weight:600; line-height:1}
+.qr-tooltip{position:absolute; bottom:115%; left:50%; transform:translateX(-50%) translateY(5px); background:#0B132B; color:#fff; padding:6px 12px; border-radius:4px; font-size:.75rem; white-space:nowrap; opacity:0; visibility:hidden; border:1px solid var(--gold); pointer-events:none}
+.qr-card:hover .qr-tooltip{opacity:1; visibility:visible; transform:translateX(-50%) translateY(0)}
+@media(max-width:768px){ .footer-col{text-align:center; margin-bottom:2rem} .qr-card{justify-content:center; margin:0 auto} }
+@media print{ .topbar,.navbar,.ticker,.sitemap,.no-print{display:none !important} .page{display:none !important} #pricelist{display:block !important} }
 </style>
 </head>
 <body>
 
-<header class="topbar"><div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
-<a class="brand" href="#" data-go="home"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#D4AF37" stroke-width="2"><circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="12" stroke-width="1"/><path d="M20 10v10l7 4"/><path d="M14 2h12M14 38h12"/></svg>Alberto Watch Company</a>
-<!-- ✅ VISITOR COUNT SPAN -->
-<div class="visitors" id="visitorCount">Visitors: 001,430</div></div></header>
-<nav class="navbar navbar-expand-lg"><div class="container"><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav mx-auto" id="menu"></ul></div></div></nav>
+<header class="topbar">
+<div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+<a class="brand" href="#" data-go="home">
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#D4AF37" stroke-width="2">
+<circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="12" stroke-width="1"/>
+<path d="M20 10v10l7 4"/><path d="M14 2h12M14 38h12"/>
+</svg>
+Alberto Watch Company
+</a>
+<div class="visitors" id="visitorCount">Visitors: Loading...</div>
+</div>
+</header>
+
+<nav class="navbar navbar-expand-lg">
+<div class="container">
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav mx-auto" id="menu"></ul>
+</div>
+</div>
+</nav>
 
 <main>
-<section class="page on" id="home"><div class="hero"><div class="container"><h1>Time, kept properly.</h1><p>Repair, appraisal and retail for Rolex, Citizen Eco-Drive, Bulova, Michael Kors and more, under one roof since 1987.</p>
-<button class="btn btn-gold btn-lg me-2" data-go="products">Shop watches</button><button class="btn btn-outline-gold btn-lg" data-go="support">Book a repair</button></div></div>
-<div class="container py-5"><div class="row g-4 text-center"><div class="col-md-4"><h4>Repair</h4><p>Movement servicing, battery and crystal replacement.</p></div><div class="col-md-4"><h4>Appraisal</h4><p>Written valuations for insurance and resale.</p></div><div class="col-md-4"><h4>Retail</h4><p>New, pre-owned and vintage timepieces.</p></div></div></div></section>
+<section class="page on" id="home">
+<div class="hero">
+<div class="container">
+<h1>Time, kept properly.</h1>
+<p>Repair, appraisal and retail for Rolex, Citizen Eco-Drive, Bulova, Michael Kors and more, under one roof since 1987.</p>
+<button class="btn btn-gold btn-lg me-2" data-go="products">Shop watches</button>
+<button class="btn btn-outline-gold btn-lg" data-go="support">Book a repair</button>
+</div>
+</div>
+<div class="container py-5">
+<div class="row g-4 text-center">
+<div class="col-md-4"><h4>Repair</h4><p>Movement servicing, battery and crystal replacement.</p></div>
+<div class="col-md-4"><h4>Appraisal</h4><p>Written valuations for insurance and resale.</p></div>
+<div class="col-md-4"><h4>Retail</h4><p>New, pre-owned and vintage timepieces.</p></div>
+</div>
+</div>
+</section>
 
-<section class="page" id="products"><div class="container"><h2 class="title">Products</h2><div class="rule"></div>
-<div class="d-flex flex-wrap gap-2 mb-4" id="cats"></div><div class="row g-4" id="grid"></div></div></section>
+<section class="page" id="products">
+<div class="container">
+<h2 class="title">Products</h2>
+<div class="rule"></div>
+<div class="d-flex flex-wrap gap-2 mb-4" id="cats"></div>
+<div class="row g-4" id="grid"></div>
+</div>
+</section>
 
-<section class="page" id="technology"><div class="container"><h2 class="title">Technology</h2><div class="rule"></div><div class="row g-4">
+<section class="page" id="technology">
+<div class="container">
+<h2 class="title">Technology</h2>
+<div class="rule"></div>
+<div class="row g-4">
 <div class="col-md-6"><div class="tech"><h4>Eco-Drive Solar</h4><p>Citizen's cell turns any light into power and runs for months in the dark.</p></div></div>
 <div class="col-md-6"><div class="tech"><h4>Swiss Automatic Movement</h4><p>A rotor winds the mainspring from wrist motion; no battery needed.</p></div></div>
 <div class="col-md-6"><div class="tech"><h4>Sapphire Crystal</h4><p>Second only to diamond in hardness, so it resists everyday scratches.</p></div></div>
-<div class="col-md-6"><div class="tech"><h4>Smart Watch Sensors</h4><p>Optical heart-rate, SpO2, GPS and accelerometers feed health tracking.</p></div></div></div></div></section>
+<div class="col-md-6"><div class="tech"><h4>Smart Watch Sensors</h4><p>Optical heart-rate, SpO2, GPS and accelerometers feed health tracking.</p></div></div>
+</div>
+</div>
+</section>
 
-<section class="page" id="locator"><div class="container"><h2 class="title">Store Locator</h2><div class="rule"></div><div class="row g-4"><div class="col-lg-5" id="stores"></div>
-<div class="col-lg-7"><iframe id="map" class="w-100 border-0" style="height:380px" loading="lazy" title="Store map" src="https://maps.google.com/maps?q=Orangi+Town+Karachi+Pakistan&output=embed"></iframe></div></div></div></section>
+<section class="page" id="locator">
+<div class="container">
+<h2 class="title">Store Locator</h2>
+<div class="rule"></div>
+<div class="row g-4">
+<div class="col-lg-5" id="stores"></div>
+<div class="col-lg-7">
+<iframe id="map" class="w-100 border-0" style="height:380px" loading="lazy" title="Store map" src="https://maps.google.com/maps?q=Orangi+Town+Karachi+Pakistan&output=embed"></iframe>
+</div>
+</div>
+</div>
+</section>
 
-<section class="page" id="support"><div class="container"><h2 class="title">Support</h2><div class="rule"></div><div class="row g-4"><div class="col-lg-6">
-<h4>Repair & appraisal</h4><p>Our watchmakers service mechanical, quartz and solar movements. Quotes are free; most repairs take 2 to 4 weeks.</p><p><b>Warranty:</b> repairs carry 12 months; new watches carry the manufacturer's term.</p></div>
-<div class="col-lg-6"><form class="needs-validation bg-white p-4 border" id="repairForm" novalidate><h5>Service inquiry</h5>
-<input class="form-control mb-2" id="rn" placeholder="Full name" required minlength="2"><input class="form-control mb-2" type="email" placeholder="Email" required>
-<select class="form-select mb-2" required><option value="">Service type</option><option>Repair</option><option>Battery replacement</option><option>Appraisal</option><option>Warranty claim</option></select>
-<input class="form-control mb-2" placeholder="Brand and model" required><textarea class="form-control mb-2" rows="3" placeholder="Describe the problem" required minlength="10"></textarea>
-<div class="invalid-feedback mb-2">Please complete all fields.</div><button class="btn btn-gold">Send inquiry</button><div class="mt-2 text-success d-none" id="repairOk">Inquiry sent. We'll reply within one business day.</div></form></div></div></div></section>
+<section class="page" id="support">
+<div class="container">
+<h2 class="title">Support</h2>
+<div class="rule"></div>
+<div class="row g-4">
+<div class="col-lg-6">
+<h4>Repair &amp; appraisal</h4>
+<p>Our watchmakers service mechanical, quartz and solar movements. Quotes are free; most repairs take 2 to 4 weeks.</p>
+<p><b>Warranty:</b> repairs carry 12 months; new watches carry the manufacturer's term.</p>
+</div>
+<div class="col-lg-6">
+<form class="needs-validation bg-white p-4 border" id="repairForm" novalidate>
+<h5>Service inquiry</h5>
+<input class="form-control mb-2" placeholder="Full name" required minlength="2">
+<input class="form-control mb-2" type="email" placeholder="Email" required>
+<select class="form-select mb-2" required>
+<option value="">Service type</option>
+<option>Repair</option>
+<option>Battery replacement</option>
+<option>Appraisal</option>
+<option>Warranty claim</option>
+</select>
+<input class="form-control mb-2" placeholder="Brand and model" required>
+<textarea class="form-control mb-2" rows="3" placeholder="Describe the problem" required minlength="10"></textarea>
+<div class="invalid-feedback mb-2">Please complete all fields.</div>
+<button class="btn btn-gold">Send inquiry</button>
+<div class="mt-2 text-success d-none" id="repairOk">Inquiry sent. We'll reply within one business day.</div>
+</form>
+</div>
+</div>
+</div>
+</section>
 
-<section class="page" id="gallery"><div class="container"><h2 class="title">Gallery</h2><div class="rule"></div><div class="row g-3 gal" id="gal"></div></div></section>
+<section class="page" id="gallery">
+<div class="container">
+<h2 class="title">Gallery</h2>
+<div class="rule"></div>
+<div class="row g-3 gal" id="gal"></div>
+</div>
+</section>
 
-<section class="page" id="pricelist"><div class="container"><h2 class="title">Price List</h2><div class="rule"></div>
-<div class="d-flex gap-2 mb-3 no-print"><input class="form-control" id="q" placeholder="Search model, brand or category"><button class="btn btn-gold text-nowrap" onclick="window.print()">Print / Save</button></div>
-<div class="table-responsive"><table class="table table-striped pl"><thead><tr><th data-k="model">Model</th><th data-k="brand">Brand</th><th data-k="category">Category</th><th data-k="availability">Availability</th><th data-k="price">Price</th></tr></thead><tbody id="pb"></tbody></table></div></div></section>
+<section class="page" id="pricelist">
+<div class="container">
+<h2 class="title">Price List</h2>
+<div class="rule"></div>
+<div class="d-flex gap-2 mb-3 no-print">
+<input class="form-control" id="q" placeholder="Search model, brand or category">
+<button class="btn btn-gold text-nowrap" onclick="window.print()">Print / Save</button>
+</div>
+<div class="table-responsive">
+<table class="table table-striped pl">
+<thead>
+<tr>
+<th data-k="model">Model</th>
+<th data-k="brand">Brand</th>
+<th data-k="category">Category</th>
+<th data-k="availability">Availability</th>
+<th data-k="price">Price (PKR)</th>
+</tr>
+</thead>
+<tbody id="pb"></tbody>
+</table>
+</div>
+</div>
+</section>
 
-<section class="page" id="about"><div class="container"><h2 class="title">About Us</h2><div class="rule"></div><div class="row g-4"><div class="col-lg-7"><p>Alberto Watch Company began as a single repair bench and grew into a full-service house for watch repair, appraisal and retail. Every watch we sell has been inspected by our own watchmakers.</p></div>
-<div class="col-lg-5"><address class="contact"><b>Email:</b> info@albertowatch.com<br><b>Address:</b> Sector 5, Orangi Town, Karachi, Pakistan<br><b>Phone:</b> +92 (21) 555-0142</address></div></div></div></section>
+<section class="page" id="about">
+<div class="container">
+<h2 class="title">About Us</h2>
+<div class="rule"></div>
+<div class="row g-4">
+<div class="col-lg-7">
+<p>Alberto Watch Company began as a single repair bench and grew into a full-service house for watch repair, appraisal and retail. Every watch we sell has been inspected by our own watchmakers.</p>
+</div>
+<div class="col-lg-5">
+<address>
+<b>Email:</b> info@albertowatch.com<br>
+<b>Address:</b> Sector 5, Orangi Town, Karachi, Pakistan<br>
+<b>Phone:</b> +92 (21) 555-0142
+</address>
+</div>
+</div>
+</div>
+</section>
 
-<section class="page" id="contact"><div class="container"><h2 class="title">Contact Us</h2><div class="rule"></div><div class="row g-4"><div class="col-lg-5"><address><b>Email:</b> info@albertowatch.com<br><b>Address:</b> Sector 5, Orangi Town, Karachi, Pakistan<br><b>Phone:</b> +92 (21) 555-0142</address></div>
-<div class="col-lg-7"><form class="needs-validation" id="contactForm" novalidate><input class="form-control mb-2" placeholder="Name" required><input class="form-control mb-2" type="email" placeholder="Email" required><textarea class="form-control mb-2" rows="4" placeholder="Message" required minlength="10"></textarea><button class="btn btn-gold">Send message</button><div class="mt-2 text-success d-none" id="contactOk">Message sent. Thank you.</div></form></div></div></div></section>
+<section class="page" id="contact">
+<div class="container">
+<h2 class="title">Contact Us</h2>
+<div class="rule"></div>
+<div class="row g-4">
+<div class="col-lg-5">
+<address>
+<b>Email:</b> info@albertowatch.com<br>
+<b>Address:</b> Sector 5, Orangi Town, Karachi, Pakistan<br>
+<b>Phone:</b> +92 (21) 555-0142
+</address>
+</div>
+<div class="col-lg-7">
+<form class="needs-validation" id="contactForm" novalidate>
+<input class="form-control mb-2" placeholder="Name" required>
+<input class="form-control mb-2" type="email" placeholder="Email" required>
+<textarea class="form-control mb-2" rows="4" placeholder="Message" required minlength="10"></textarea>
+<button class="btn btn-gold">Send message</button>
+<div class="mt-2 text-success d-none" id="contactOk">Message sent. Thank you.</div>
+</form>
+</div>
+</div>
+</div>
+</section>
 
-<section class="page" id="sitemap"><div class="container"><h2 class="title">Site Map</h2><div class="rule"></div><div class="row" id="smBig"></div></div></section>
+<section class="page" id="sitemap">
+<div class="container">
+<h2 class="title">Site Map</h2>
+<div class="rule"></div>
+<div class="row" id="smBig"></div>
+</div>
+</section>
 </main>
 
 <footer class="sitemap">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-3 col-6 footer-col">
-                <h5 class="footer-title">Pages</h5>
-                <div class="footer-links" id="smPages"></div>
-            </div>
-            <div class="col-md-3 col-6 footer-col">
-                <h5 class="footer-title">Product lines</h5>
-                <div class="footer-links" id="smCats"></div>
-            </div>
-            <div class="col-md-3 col-12 footer-col mt-4 mt-md-0">
-                <h5 class="footer-title">Contact</h5>
-                <div class="footer-contact-info">
-                    Sector 5, Orangi Town,<br>Karachi, Pakistan<br>
-                    info@albertowatch.com<br>
-                    +92 (21) 555-0142
-                </div>
-            </div>
-            <div class="col-md-3 col-12 footer-col mt-4 mt-md-0 text-center text-md-start">
-                <h5 class="footer-title">Alberto Watch Co.</h5>
-                <div class="d-flex justify-content-center justify-content-md-start">
-                    <a href="https://www.facebook.com/share/1GzY7dxLMd/" target="_blank" rel="noopener noreferrer" class="qr-card">
-                        <div class="qr-tooltip">Scan or Click to visit page</div>
-                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://www.facebook.com/share/1GzY7dxLMd/" alt="Tahami Tech QR">
-                        <div class="qr-text-wrap">
-                            <span class="qr-text-top">Designed by</span>
-                            <span class="qr-text-bottom">Tahami Tech</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
+<div class="container">
+<div class="row">
+<div class="col-md-3 col-6 footer-col">
+<h5 class="footer-title">Pages</h5>
+<div class="footer-links" id="smPages"></div>
+</div>
+<div class="col-md-3 col-6 footer-col">
+<h5 class="footer-title">Product lines</h5>
+<div class="footer-links" id="smCats"></div>
+</div>
+<div class="col-md-3 col-12 footer-col mt-4 mt-md-0">
+<h5 class="footer-title">Contact</h5>
+<div class="footer-contact-info">
+Sector 5, Orangi Town,<br>Karachi, Pakistan<br>
+info@albertowatch.com<br>
++92 311 1383811
+</div>
+</div>
+<div class="col-md-3 col-12 footer-col mt-4 mt-md-0 text-center text-md-start">
+<h5 class="footer-title">Alberto Watch Co.</h5>
+<a href="https://www.facebook.com/share/1GzY7dxLMd/" target="_blank" rel="noopener noreferrer" class="qr-card">
+<div class="qr-tooltip">Scan or Click to visit page</div>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://www.facebook.com/share/1GzY7dxLMd/" alt="Tahami Tech QR">
+<div class="qr-text-wrap">
+<span class="qr-text-top">Designed by</span>
+<span class="qr-text-bottom">Tahami Tech</span>
+</div>
+</a>
+</div>
+</div>
+</div>
 </footer>
 
-<div class="modal fade" id="wm" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h4 class="modal-title" id="wmT"></h4><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body" id="wmB"></div></div></div></div>
-<div class="modal fade" id="lb" tabindex="-1"><div class="modal-dialog modal-xl modal-dialog-centered"><div class="modal-content bg-dark"><button class="btn-close btn-close-white ms-auto m-2" data-bs-dismiss="modal"></button><img id="lbI" class="w-100" alt=""></div></div></div>
+<div class="modal fade" id="wm" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header">
+<h4 class="modal-title" id="wmT"></h4>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body" id="wmB"></div>
+</div>
+</div>
+</div>
 
-<div class="ticker" role="marquee"><div class="ticker-track"><span><b>Date:</b> <i id="tDate"></i></span><span><b>Time:</b> <i id="tTime"></i></span><span><b>Location:</b> <i id="tLoc">Orangi, Karachi, Pakistan</i></span></div></div>
+<div class="modal fade" id="lb" tabindex="-1">
+<div class="modal-dialog modal-xl modal-dialog-centered">
+<div class="modal-content bg-dark">
+<button class="btn-close btn-close-white ms-auto m-2" data-bs-dismiss="modal"></button>
+<img id="lbI" class="w-100" alt="">
+</div>
+</div>
+</div>
+
+<div class="ticker">
+<div class="ticker-track">
+<span><b>Date:</b> <i id="tDate"></i></span>
+<span><b>Time:</b> <i id="tTime"></i></span>
+<span><b>Location:</b> <i id="tLoc">Orangi, Karachi, Pakistan</i></span>
+</div>
+</div>
 
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<!-- REAL VISITOR COUNTER CODE -->
 <script>
-document.addEventListener("DOMContentLoaded", async function() {
-    const counterSpan = document.getElementById('visitorCount');
-    const START_COUNT = 1430;
-
-    const formatNumber = (num) => {
-        return "Visitors: " + String(num).padStart(6, '0').replace(/(\d{3})(\d{3})/, '$1,$2');
-    };
-
-    counterSpan.textContent = formatNumber(START_COUNT);
-
-    try {
-        const TOKEN = 'ut_2mD68p6cJbA541X8jTlIfvIhE6CvqGXQSkKMrub6'; // <-- Yahan NAYA Wala Token dalna hai, purana wala nahi
-        const WORKSPACE = 'tahamitech-lang-s-team';
-        const COUNTER = 'alberto-visits';
-
-        const response = await fetch(`https://api.counterapi.dev/v1/${WORKSPACE}/${COUNTER}/up`, {
-            method: 'GET',
-            headers: {
-                'Authorization': `Bearer ${TOKEN}`,
-                'Content-Type': 'application/json'
-            }
-        });
-
-        const data = await response.json();
-
-        // FIX: Bara C wala Count bhi check karo, Chhota c wala bhi
-        const apiCount = data.Count ?? data.count ?? 0;
-
-        if (response.ok) {
-            const finalCount = START_COUNT + apiCount;
-            counterSpan.textContent = formatNumber(finalCount);
-        } else {
-            throw new Error("API Response Error");
-        }
-
-    } catch (error) {
-        console.warn("Visitor API failed. Showing fallback count:", error);
-        counterSpan.textContent = formatNumber(START_COUNT);
-    }
+// Yahan se visitor counter ka kaam shuru hota hai
+document.addEventListener("DOMContentLoaded", function(){
+  var counterBox = document.getElementById('visitorCount');
+  counterBox.textContent = "Visitors: Loading...";
+  fetch("https://api.countapi.xyz/hit/alberto-watch/visits")
+    .then(function(res){ return res.json(); })
+    .then(function(data){
+      // Number ko 6 digit me dikhana hai
+      var num = String(data.value).padStart(6, '0');
+      counterBox.textContent = "Visitors: " + num.slice(0,3) + "," + num.slice(3);
+    })
+    .catch(function(){
+      // Agar API fail ho jaye to fallback number dikhana hai
+      counterBox.textContent = "Visitors: 001,430";
+    });
 });
 </script>
 
-<!-- MAIN APP SCRIPT -->
 <script>
-// FALLBACK data (Images updated to .webp as requested)
-const FALLBACK = [{"id":1,"brand":"Rolex","model":"Submariner Date","category":"Luxury","movement":"Automatic (Cal. 3235)","water":"300 m","warranty":"5 years","price":14500,"availability":"Made to order","image":"images/rolex-41mm.webp","description":"The benchmark diver, in Oystersteel with a unidirectional ceramic bezel."},{"id":2,"brand":"Rolex","model":"Datejust 36","category":"Luxury","movement":"Automatic (Cal. 3235)","water":"100 m","warranty":"5 years","price":11200,"availability":"In stock","image":"images/rolex-just36.webp","description":"A fluted bezel and Jubilee bracelet define the everyday classic."},{"id":3,"brand":"Rolex","model":"GMT-Master II","category":"Luxury","movement":"Automatic (Cal. 3285)","water":"100 m","warranty":"5 years","price":13800,"availability":"Waitlist","image":"images/rolex-gmt.webp","description":"Dual time zones with a two-colour Cerachrom bezel for frequent travellers."},{"id":4,"brand":"Citizen","model":"Eco-Drive Promaster Diver","category":"Luxury","movement":"Eco-Drive Solar Quartz","water":"200 m","warranty":"5 years","price":395,"availability":"In stock","image":"images/eco-drive.webp","description":"Light-powered diver that never needs a battery change."},{"id":5,"brand":"Citizen","model":"Eco-Drive Corso","category":"Luxury","movement":"Eco-Drive Solar Quartz","water":"50 m","warranty":"5 years","price":249,"availability":"In stock","image":"images/eco-drive-corso.webp","description":"A slim dress watch powered by any light source."},{"id":6,"brand":"Michael Kors","model":"Bradshaw Chronograph","category":"Luxury","movement":"Quartz Chronograph","water":"50 m","warranty":"2 years","price":275,"availability":"In stock","image":"images/bradshow.webp","description":"Bold gold-tone case with a three-eye chronograph dial."},{"id":7,"brand":"Bulova","model":"Lunar Pilot Chronograph","category":"Vintage","movement":"Precisionist Quartz","water":"30 m","warranty":"3 years","price":595,"availability":"In stock","image":"images/lunarpilot.webp","description":"A re-issue of the watch worn on the Moon in 1971."},{"id":8,"brand":"Bulova","model":"Accutron Spaceview 1960","category":"Vintage","movement":"Tuning-fork Electrostatic","water":"30 m","warranty":"3 years","price":1450,"availability":"Limited","image":"images/accutrone.webp","description":"Exposed dial and tuning-fork movement from the 1960s."},{"id":9,"brand":"Omega","model":"Seamaster 1960s (Pre-owned)","category":"Vintage","movement":"Manual wind (Cal. 552)","water":"Not rated","warranty":"1 year (store)","price":2100,"availability":"1 piece","image":"images/seamester.webp","description":"Serviced and appraised in our workshop, with a patinated dial."},{"id":10,"brand":"Seiko","model":"6139 Chronograph (Pre-owned)","category":"Vintage","movement":"Automatic Chronograph","water":"Not rated","warranty":"1 year (store)","price":1250,"availability":"1 piece","image":"images/sieko 1.webp","description":"The first automatic chronograph in space, fully restored."},{"id":11,"brand":"Michael Kors","model":"Gen 6 Bradshaw Smartwatch","category":"Smart Watches","movement":"Wear OS Smart","water":"30 m","warranty":"2 years","price":299,"availability":"In stock","image":"images/michael-cores.webp","description":"Wear OS with heart-rate, GPS and NFC payments."},{"id":12,"brand":"Citizen","model":"CZ Smart","category":"Smart Watches","movement":"Wear OS Smart","water":"50 m","warranty":"2 years","price":350,"availability":"In stock","image":"images/citizen-cz.webp","description":"IBM Watson-powered coaching with SpO2 and sleep tracking."}];
+// Agar watches.json file na mile to ye list use hogi
+var FALLBACK = [
+  {"id":1,"brand":"Rolex","model":"Submariner Date","category":"Luxury","movement":"Automatic (Cal. 3235)","water":"300 m","warranty":"5 years","price":14500,"availability":"Made to order","image":"images/rolex-41mm.webp","description":"The benchmark diver, in Oystersteel with a unidirectional ceramic bezel."},
+  {"id":2,"brand":"Rolex","model":"Datejust 36","category":"Luxury","movement":"Automatic (Cal. 3235)","water":"100 m","warranty":"5 years","price":11200,"availability":"In stock","image":"images/rolex-just36.webp","description":"A fluted bezel and Jubilee bracelet define the everyday classic."},
+  {"id":3,"brand":"Rolex","model":"GMT-Master II","category":"Luxury","movement":"Automatic (Cal. 3285)","water":"100 m","warranty":"5 years","price":13800,"availability":"Waitlist","image":"images/rolex-gmt.webp","description":"Dual time zones with a two-colour Cerachrom bezel for frequent travellers."},
+  {"id":4,"brand":"Citizen","model":"Eco-Drive Promaster Diver","category":"Luxury","movement":"Eco-Drive Solar Quartz","water":"200 m","warranty":"5 years","price":395,"availability":"In stock","image":"images/eco-drive.webp","description":"Light-powered diver that never needs a battery change."},
+  {"id":5,"brand":"Citizen","model":"Eco-Drive Corso","category":"Luxury","movement":"Eco-Drive Solar Quartz","water":"50 m","warranty":"5 years","price":249,"availability":"In stock","image":"images/eco-drive-corso.webp","description":"A slim dress watch powered by any light source."},
+  {"id":6,"brand":"Michael Kors","model":"Bradshaw Chronograph","category":"Luxury","movement":"Quartz Chronograph","water":"50 m","warranty":"2 years","price":275,"availability":"In stock","image":"images/bradshow.webp","description":"Bold gold-tone case with a three-eye chronograph dial."},
+  {"id":7,"brand":"Bulova","model":"Lunar Pilot Chronograph","category":"Vintage","movement":"Precisionist Quartz","water":"30 m","warranty":"3 years","price":595,"availability":"In stock","image":"images/lunarpilot.webp","description":"A re-issue of the watch worn on the Moon in 1971."},
+  {"id":8,"brand":"Bulova","model":"Accutron Spaceview 1960","category":"Vintage","movement":"Tuning-fork Electrostatic","water":"30 m","warranty":"3 years","price":1450,"availability":"Limited","image":"images/accutrone.webp","description":"Exposed dial and tuning-fork movement from the 1960s."},
+  {"id":9,"brand":"Omega","model":"Seamaster 1960s (Pre-owned)","category":"Vintage","movement":"Manual wind (Cal. 552)","water":"Not rated","warranty":"1 year (store)","price":2100,"availability":"1 piece","image":"images/seamester.webp","description":"Serviced and appraised in our workshop, with a patinated dial."},
+  {"id":10,"brand":"Seiko","model":"6139 Chronograph (Pre-owned)","category":"Vintage","movement":"Automatic Chronograph","water":"Not rated","warranty":"1 year (store)","price":1250,"availability":"1 piece","image":"images/sieko 1.webp","description":"The first automatic chronograph in space, fully restored."},
+  {"id":11,"brand":"Michael Kors","model":"Gen 6 Bradshaw Smartwatch","category":"Smart Watches","movement":"Wear OS Smart","water":"30 m","warranty":"2 years","price":299,"availability":"In stock","image":"images/michael-cores.webp","description":"Wear OS with heart-rate, GPS and NFC payments."},
+  {"id":12,"brand":"Citizen","model":"CZ Smart","category":"Smart Watches","movement":"Wear OS Smart","water":"50 m","warranty":"2 years","price":350,"availability":"In stock","image":"images/citizen-cz.webp","description":"IBM Watson-powered coaching with SpO2 and sleep tracking."}
+];
 
-const PAGES=[["home","Home"],["products","Products"],["technology","Technology"],["locator","Store Locator"],["support","Support"],["gallery","Gallery"],["pricelist","Price List"],["about","About Us"],["contact","Contact Us"],["sitemap","Site Map"]];
-const CATS=["All Watches","Luxury","Vintage","Smart Watches"];
+// Saare pages ke naam yahan hain, menu isi se banega
+var PAGES = [["home","Home"],["products","Products"],["technology","Technology"],["locator","Store Locator"],["support","Support"],["gallery","Gallery"],["pricelist","Price List"],["about","About Us"],["contact","Contact Us"],["sitemap","Site Map"]];
+var CATS = ["All Watches","Luxury","Vintage","Smart Watches"];
 
-const STORES=[
+// Dukaano ki list
+var STORES = [
   ["Orangi Town Flagship","Sector 5, Orangi Town, Karachi, Pakistan","Mon-Sat 10-19, Sun 12-17","Orangi Town Karachi Pakistan"],
   ["Flagship: Fifth Avenue","350 Fifth Avenue, New York, NY","Mon-Sat 10-19, Sun 12-17","350 Fifth Avenue New York"],
   ["Beverly Hills","9570 Wilshire Blvd, Beverly Hills, CA","Mon-Sat 10-18","9570 Wilshire Blvd Beverly Hills"],
   ["Chicago Magnificent Mile","900 N Michigan Ave, Chicago, IL","Mon-Sat 10-18, Sun 12-17","900 N Michigan Ave Chicago"]
 ];
 
-const PH="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400"><rect fill="#0B132B" width="600" height="400"/><circle cx="300" cy="200" r="90" fill="none" stroke="#D4AF37" stroke-width="4"/><path d="M300 140v60l40 24" stroke="#D4AF37" stroke-width="4" fill="none"/></svg>');
-let W=[],cat="All Watches",sortK="model",sortD=1;
+// Agar tasveer na mile to ye placeholder dikhana hai
+var PLACEHOLDER = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400"><rect fill="#0B132B" width="600" height="400"/><circle cx="300" cy="200" r="90" fill="none" stroke="#D4AF37" stroke-width="4"/><path d="M300 140v60l40 24" stroke="#D4AF37" stroke-width="4" fill="none"/></svg>');
 
-const fmt = n => "Rs. " + (n * 278).toLocaleString("en-PK"); 
+var selectedCategory = "All Watches";
+var watches = FALLBACK.slice();
+var sortKey = "model";
+var sortDir = 1;
 
-const img=(s,a,lazy=true)=>`<img src="${s}" alt="${a}" loading="${lazy?'lazy':'eager'}" decoding="async" width="600" height="400" onerror="this.onerror=null;this.src='${PH}'">`;
-
-function show(id){
-  const $n=$("#"+id);if($n.hasClass("on"))return;
-  $(".page.on").fadeOut(200,function(){$(this).removeClass("on");$n.hide().addClass("on").fadeIn(300)});
-  $("#menu .nav-link").removeClass("active").filter(`[data-go=${id}]`).addClass("active");
-  bootstrap.Collapse.getInstance(document.getElementById("nav"))?.hide();
-  window.scrollTo({top:0});
-}
-function drawGrid(){
-  const list=W.filter(w=>cat==="All Watches"||w.category===cat);
-  $("#grid").fadeOut(150,function(){
-    $(this).html(list.map((w, i)=>`<div class="col-sm-6 col-lg-4"><div class="wcard" data-id="${w.id}">${img(w.image,w.brand+" "+w.model, i>=4)}<div class="p-3"><div class="brandname">${w.brand} · ${w.category}</div><h5>${w.model}</h5><div class="d-flex justify-content-between align-items-center"><span class="price">${fmt(w.price)}</span><button class="btn btn-sm btn-outline-dark">View details</button></div></div></div></div>`).join("")||"<p>No watches in this line yet.</p>").fadeIn(300)});
-}
-function drawTable(){
-  const q=$("#q").val().toLowerCase();
-  const r=W.filter(w=>(w.brand+w.model+w.category).toLowerCase().includes(q)).sort((a,b)=>(a[sortK]>b[sortK]?1:-1)*sortD);
-  $("#pb").html(r.map(w=>`<tr><td>${w.model}</td><td>${w.brand}</td><td>${w.category}</td><td>${w.availability}</td><td>${fmt(w.price)}</td></tr>`).join(""));
-}
-function openWatch(id){
-  const w=W.find(x=>x.id==id);$("#wmT").text(w.brand+" "+w.model);
-  $("#wmB").html(`<div class="row g-3"><div class="col-md-6">${img(w.image,w.model,false)}</div><div class="col-md-6"><p>${w.description}</p><table class="table table-sm"><tr><th>Brand</th><td>${w.brand}</td></tr><tr><th>Model</th><td>${w.model}</td></tr><tr><th>Category</th><td>${w.category}</td></tr><tr><th>Movement</th><td>${w.movement}</td></tr><tr><th>Water resistance</th><td>${w.water}</td></tr><tr><th>Warranty</th><td>${w.warranty}</td></tr><tr><th>Availability</th><td>${w.availability}</td></tr></table><h4 class="price">${fmt(w.price)}</h4></div></div>`);
-  bootstrap.Modal.getOrCreateInstance("#wm").show();
-}
-function init(){
-  $("#menu").html(PAGES.map(p=>`<li class="nav-item"><a class="nav-link" data-go="${p[0]}">${p[1]}</a></li>`).join(""));
-  $("#menu .nav-link[data-go=home]").addClass("active");
-  $("#cats").html(CATS.map(c=>`<button class="btn btn-outline-gold ${c===cat?"active":""}" style="color:#8a7424" data-cat="${c}">${c}</button>`).join(""));
-  $("#smPages").html(PAGES.map(p=>`<a data-go="${p[0]}">${p[1]}</a>`).join(""));
-  $("#smCats").html(CATS.map(c=>`<a data-cat-go="${c}">${c}</a>`).join(""));
-  $("#smBig").html(`<div class="col-md-6">${PAGES.map(p=>`<p><a href="#" data-go="${p[0]}">${p[1]}</a></p>`).join("")}</div><div class="col-md-6">${CATS.map(c=>`<p><a href="#" data-cat-go="${c}">Products: ${c}</a></p>`).join("")}</div>`);
-  $("#stores").html(STORES.map((s,i)=>`<div class="bg-white border p-3 mb-3 store${i===0?" sel border-warning":""}" data-q="${s[3]}"><h5>${s[0]}</h5><div>${s[1]}</div><small>${s[2]}</small><div><button class="btn btn-sm btn-gold mt-2">Show on map</button></div></div>`).join(""));
-  $("#gal").html(W.map(w=>`<div class="col-6 col-md-3">${img(w.image,w.brand+" "+w.model,true).replace("<img","<img data-lb")}</div>`).join(""));
-  $("#map").attr("src","https://maps.google.com/maps?output=embed&q="+encodeURIComponent("Orangi Town Karachi Pakistan"));
-  drawGrid();drawTable();
-}
-$(document).on("click","[data-go]",function(e){e.preventDefault();show($(this).data("go"))});
-$(document).on("click","[data-cat],[data-cat-go]",function(e){e.preventDefault();cat=$(this).data("cat")||$(this).data("catGo");$("#cats .btn").removeClass("active").filter((i,b)=>$(b).data("cat")===cat).addClass("active");show("products");drawGrid()});
-$(document).on("click",".wcard",function(){openWatch($(this).data("id"))});
-$(document).on("click","[data-lb]",function(){$("#lbI").attr("src",this.src);bootstrap.Modal.getOrCreateInstance("#lb").show()});
-$(document).on("click",".store",function(){$("#map").fadeOut(150,function(){$(this).attr("src","https://maps.google.com/maps?output=embed&q="+encodeURIComponent($(".store.sel").data("q")||"")).fadeIn(250)});$(".store").removeClass("sel border-warning");$(this).addClass("sel border-warning");$("#map").attr("src","https://maps.google.com/maps?output=embed&q="+encodeURIComponent($(this).data("q")))});
-$("#q").on("input",drawTable);
-$(".pl th").on("click",function(){const k=$(this).data("k");sortD=k===sortK?-sortD:1;sortK=k;drawTable()});
-$("form.needs-validation").on("submit",function(e){e.preventDefault();$(this).addClass("was-validated");if(this.checkValidity()){$(this).find(".text-success").removeClass("d-none").hide().fadeIn(300);this.reset();$(this).removeClass("was-validated")}});
-
-function tick(){
-  const d=new Date();
-  $("#tDate").text(d.toLocaleDateString("en-US",{weekday:"long",year:"numeric",month:"long",day:"numeric",timeZone:"Asia/Karachi"}));
-  $("#tTime").text(d.toLocaleTimeString("en-US",{timeZone:"Asia/Karachi"}));
-}
-tick();setInterval(tick,1000);
-
-if(navigator.geolocation){
-  navigator.geolocation.getCurrentPosition(
-    p=>{
-      $.getJSON(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${p.coords.latitude}&longitude=${p.coords.longitude}&localityLanguage=en`)
-       .done(r=>$("#tLoc").text([r.city||r.locality,r.countryName].filter(Boolean).join(", ")||"Orangi, Karachi, Pakistan"))
-       .fail(()=>$("#tLoc").text(p.coords.latitude.toFixed(2)+", "+p.coords.longitude.toFixed(2)));
-    },
-    ()=>$("#tLoc").text("Orangi, Karachi, Pakistan"),
-    {timeout:10000}
-  );
-} else {
-  $("#tLoc").text("Orangi, Karachi, Pakistan");
+// Qemat ko Pakistani Rupees me dikhana
+function formatPrice(p){
+  return "Rs. " + p.toLocaleString("en-PK");
 }
 
-$.getJSON("watches.json").done(d=>{W=d}).fail(()=>{W=FALLBACK}).always(init);
+// Ek ghari ka card banana
+function makeCard(w, i){
+  var img = w.image || PLACEHOLDER;
+  return '<div class="col-md-4"><div class="wcard" onclick="openWatch(' + i + ')"><img loading="' + (i < 4 ? 'eager' : 'lazy') + '" src="' + img + '" onerror="this.src=\'' + PLACEHOLDER + '\'" alt="' + w.brand + ' ' + w.model + '"><div class="p-3 d-flex flex-column flex-grow-1"><div class="brandname">' + w.brand + '</div><h5>' + w.model + '</h5><p class="small text-muted flex-grow-1">' + (w.description || '') + '</p><div class="d-flex justify-content-between align-items-center"><span class="price">' + formatPrice(w.price) + '</span><small>' + w.availability + '</small></div></div></div></div>';
+}
+
+// Products wali list banana
+function makeList(){
+  var grid = document.getElementById('grid');
+  if(!grid) return;
+  var shown = watches.filter(function(w){
+    if(selectedCategory === "All Watches") return true;
+    return w.category === selectedCategory;
+  });
+  if(shown.length === 0){
+    grid.innerHTML = '<div class="col-12"><p>No watches found in this category.</p></div>';
+    return;
+  }
+  var html = "";
+  for(var i = 0; i < shown.length; i++){
+    var realIndex = watches.indexOf(shown[i]);
+    html += makeCard(shown[i], realIndex);
+  }
+  grid.innerHTML = html;
+}
+
+// Category wale button banana
+function makeCategoryButtons(){
+  var box = document.getElementById('cats');
+  if(!box) return;
+  var html = "";
+  for(var i = 0; i < CATS.length; i++){
+    var active = (CATS[i] === selectedCategory) ? " active" : "";
+    html += '<button class="btn btn-outline-gold' + active + '" data-cat="' + CATS[i] + '">' + CATS[i] + '</button>';
+  }
+  box.innerHTML = html;
+  var btns = box.querySelectorAll('button');
+  for(var j = 0; j < btns.length; j++){
+    btns[j].addEventListener('click', function(){
+      selectedCategory = this.getAttribute('data-cat');
+      makeCategoryButtons();
+      makeList();
+    });
+  }
+}
+
+// Price list wali table banana
+function makeTable(){
+  var body = document.getElementById('pb');
+  if(!body) return;
+  var typed = (document.getElementById('q').value || "").toLowerCase();
+  var list = watches.filter(function(w){
+    if(!typed) return true;
+    return (w.model + " " + w.brand + " " + w.category).toLowerCase().indexOf(typed) !== -1;
+  });
+  list.sort(function(a, b){
+    var x = a[sortKey], y = b[sortKey];
+    if(typeof x === "string") return x.localeCompare(y) * sortDir;
+    return (x - y) * sortDir;
+  });
+  var html = "";
+  for(var i = 0; i < list.length; i++){
+    html += '<tr><td>' + list[i].model + '</td><td>' + list[i].brand + '</td><td>' + list[i].category + '</td><td>' + list[i].availability + '</td><td>' + formatPrice(list[i].price) + '</td></tr>';
+  }
+  body.innerHTML = html;
+}
+
+// Gallery banana
+function makeGallery(){
+  var gal = document.getElementById('gal');
+  if(!gal) return;
+  var html = "";
+  for(var i = 0; i < watches.length; i++){
+    html += '<div class="col-md-4"><img loading="lazy" src="' + (watches[i].image || PLACEHOLDER) + '" onerror="this.src=\'' + PLACEHOLDER + '\'" onclick="openImage(this.src)" alt="' + watches[i].model + '"></div>';
+  }
+  gal.innerHTML = html;
+}
+
+// Dukaano ki list banana
+function makeStores(){
+  var box = document.getElementById('stores');
+  if(!box) return;
+  var html = "";
+  for(var i = 0; i < STORES.length; i++){
+    html += '<div class="mb-4"><h5>' + STORES[i][0] + '</h5><p>' + STORES[i][1] + '<br>' + STORES[i][2] + '</p><button class="btn btn-outline-gold btn-sm" data-map="' + STORES[i][3] + '">View on map</button></div>';
+  }
+  box.innerHTML = html;
+  var btns = box.querySelectorAll('button');
+  for(var j = 0; j < btns.length; j++){
+    btns[j].addEventListener('click', function(){
+      document.getElementById('map').src = "https://maps.google.com/maps?q=" + encodeURIComponent(this.getAttribute('data-map')) + "&output=embed";
+    });
+  }
+}
+
+// Navbar ka menu banana
+function makeMenu(){
+  var menu = document.getElementById('menu');
+  if(!menu) return;
+  var html = "";
+  for(var i = 0; i < PAGES.length; i++){
+    var active = (i === 0) ? " active" : "";
+    html += '<li class="nav-item"><a class="nav-link' + active + '" data-go="' + PAGES[i][0] + '">' + PAGES[i][1] + '</a></li>';
+  }
+  menu.innerHTML = html;
+}
+
+// Footer aur sitemap banana
+function makeFooter(){
+  var smPages = document.getElementById('smPages');
+  var smCats = document.getElementById('smCats');
+  var smBig = document.getElementById('smBig');
+  if(smPages){
+    var h1 = "";
+    for(var i = 0; i < PAGES.length; i++){ h1 += '<a data-go="' + PAGES[i][0] + '">' + PAGES[i][1] + '</a>'; }
+    smPages.innerHTML = h1;
+  }
+  if(smCats){
+    var h2 = "";
+    for(var j = 0; j < CATS.length; j++){ h2 += '<a data-catlink="' + CATS[j] + '">' + CATS[j] + '</a>'; }
+    smCats.innerHTML = h2;
+  }
+  if(smBig){
+    var h3 = "";
+    for(var k = 0; k < PAGES.length; k++){ h3 += '<div class="col-md-4 mb-3"><a data-go="' + PAGES[k][0] + '">' + PAGES[k][1] + '</a></div>'; }
+    smBig.innerHTML = h3;
+  }
+}
+
+// Kisi page par jana
+function openPage(name){
+  var pages = document.querySelectorAll('.page');
+  for(var i = 0; i < pages.length; i++){ pages[i].classList.remove('on'); }
+  var target = document.getElementById(name);
+  if(target) target.classList.add('on');
+  var links = document.querySelectorAll('.nav-link');
+  for(var j = 0; j < links.length; j++){
+    if(links[j].getAttribute('data-go') === name) links[j].classList.add('active');
+    else links[j].classList.remove('active');
+  }
+  window.scrollTo(0, 0);
+}
+
+// Ghari ki popup kholni
+function openWatch(i){
+  var w = watches[i];
+  if(!w) return;
+  document.getElementById('wmT').textContent = w.brand + " " + w.model;
+  document.getElementById('wmB').innerHTML = '<img src="' + (w.image || PLACEHOLDER) + '" onerror="this.src=\'' + PLACEHOLDER + '\'"><div class="mt-3"><p>' + (w.description || '') + '</p><p><b>Movement:</b> ' + (w.movement || '-') + ' | <b>Water:</b> ' + (w.water || '-') + ' | <b>Warranty:</b> ' + (w.warranty || '-') + '</p><p><b>Price:</b> ' + formatPrice(w.price) + ' | <b>Availability:</b> ' + w.availability + '</p></div>';
+  new bootstrap.Modal(document.getElementById('wm')).show();
+}
+
+// Gallery ki badi tasveer kholni
+function openImage(src){
+  document.getElementById('lbI').src = src;
+  new bootstrap.Modal(document.getElementById('lb')).show();
+}
+
+// Neeche wali patti me date aur time dikhana
+function makeTime(){
+  var now = new Date();
+  var d = document.getElementById('tDate');
+  var t = document.getElementById('tTime');
+  if(d) d.textContent = now.toDateString();
+  if(t) t.textContent = now.toLocaleTimeString();
+}
+
+// Sab kuch shuru karna, pehle menu phir baqi
+function startApp(){
+  makeMenu();
+  makeCategoryButtons();
+  makeList();
+  makeTable();
+  makeGallery();
+  makeStores();
+  makeFooter();
+  makeTime();
+  setInterval(makeTime, 1000);
+  // Search wale box me likhte hi table badal jaye
+  var q = document.getElementById('q');
+  if(q) q.addEventListener('input', makeTable);
+  // Table ke heading par click karne se sort ho
+  var ths = document.querySelectorAll('table.pl th');
+  for(var i = 0; i < ths.length; i++){
+    ths[i].addEventListener('click', function(){
+      var k = this.getAttribute('data-k');
+      if(sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = 1; }
+      makeTable();
+    });
+  }
+  // Har click par page badalna
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-go]');
+    if(btn){
+      e.preventDefault();
+      openPage(btn.getAttribute('data-go'));
+      var nav = document.getElementById('nav');
+      if(nav) nav.classList.remove('show');
+      return;
+    }
+    var catLink = e.target.closest('[data-catlink]');
+    if(catLink){
+      selectedCategory = catLink.getAttribute('data-catlink');
+      makeCategoryButtons();
+      makeList();
+      openPage('products');
+    }
+  });
+  // Repair wali form
+  var rf = document.getElementById('repairForm');
+  if(rf){
+    rf.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!rf.checkValidity()){ rf.classList.add('was-validated'); return; }
+      document.getElementById('repairOk').classList.remove('d-none');
+    });
+  }
+  // Contact wali form
+  var cf = document.getElementById('contactForm');
+  if(cf){
+    cf.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!cf.checkValidity()){ cf.classList.add('was-validated'); return; }
+      document.getElementById('contactOk').classList.remove('d-none');
+    });
+  }
+  // Pehle watches.json se koshish karo, na mile to FALLBACK hi rakho
+  fetch('watches.json').then(function(r){ if(!r.ok) throw new Error('no json'); return r.json(); }).then(function(data){
+    if(Array.isArray(data) && data.length > 0){ watches = data; }
+    else if(data && Array.isArray(data.watches)){ watches = data.watches; }
+    makeList(); makeTable(); makeGallery();
+  }).catch(function(){ /* watches.json nahi mila to FALLBACK hi chalega */ });
+}
+
+// Page khulne par sab shuru karo
+document.addEventListener('DOMContentLoaded', startApp);
 </script>
 </body>
 </html>
