@@ -37,6 +37,12 @@ h1,h2,h3,h4,.brand{font-family:'Playfair Display',serif}
 .navbar .nav-link{color:#cfd3e0; padding:.8rem .9rem; border-bottom:2px solid transparent; cursor:pointer}
 .navbar .nav-link:hover{color:var(--gold)}
 .navbar .nav-link.active{color:var(--gold); border-bottom-color:var(--gold)}
+
+/* Hamburger wala button hai, mobile par saaf nazar aaye is liye golden aur mota kiya hai */
+.navbar-toggler{border:2px solid var(--gold) !important; background:#0f1a3a; padding:8px 10px; border-radius:6px; box-shadow:0 0 0 1px rgba(212,175,55,.35)}
+.navbar-toggler:focus{box-shadow:0 0 0 3px rgba(212,175,55,.45) !important; outline:none}
+.navbar-toggler-icon{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23D4AF37' stroke-width='3' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important; width:28px; height:28px; opacity:1}
+
 .page{display:none; padding:3.5rem 0; min-height:70vh}
 .page.on{display:block}
 .hero{background:linear-gradient(rgba(11,19,43,.82),rgba(11,19,43,.88)),url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1600&q=70') center/cover; color:#fff; padding:7rem 0; text-align:center}
